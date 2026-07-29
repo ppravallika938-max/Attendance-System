@@ -1,0 +1,35 @@
+print("Student Attendance System")
+print("------------------------")
+
+student1 = input("Enter student 1 name: ")
+student2 = input("Enter student 2 name: ")
+student3 = input("Enter student 3 name: ")
+student4 = input("Enter student 4 name: ")
+student5 = input("Enter student 5 name: ")
+student6 = input("Enter student 6 name: ")
+student7 = input("Enter student 7 name: ")
+student8 = input("Enter student 8 name: ")
+
+
+att1 = input("Enter attendance for " + student1 + " (P/A): ")
+att2 = input("Enter attendance for " + student2 + " (P/A): ")
+att3 = input("Enter attendance for " + student3 + " (P/A): ")
+att4 = input("Enter attendance for " + student4 + " (P/A): ")
+att5 = input("Enter attendance for " + student5 + " (P/A): ")
+att6 = input("Enter attendance for " + student6 + " (P/A): ")
+att7 = input("Enter attendance for " + student7 + " (P/A): ")
+att8 = input("Enter attendance for " + student8 + " (P/A): ")
+
+print("\nAttendance Report")
+print("-----------------")
+
+print(student1, ":", att1)
+print(student2, ":", att2)
+print(student3, ":", att3)
+print(student4, ":", att4)
+print(student5, ":", att5)
+print(student6, ":", att6)
+print(student7, ":", att7)
+print(student8, ":", att8)
+
+print("\nAttendance Recorded Successfully!")
